@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Expeditions Through China | THE MODERN CALLIGRAPHER</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-fixed-dim": "#b5c8df",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#e9c349",
+                        "surface-bright": "#faf9f8",
+                        secondary: "#735c00",
+                        "surface-container-high": "#e9e8e7",
+                        "on-primary-container": "#ff8580",
+                        primary: "#590009",
+                        "on-secondary-container": "#745c00",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-background": "#1a1c1c",
+                        "tertiary-container": "#2e4052",
+                        "surface-container": "#eeeeed",
+                        "inverse-on-surface": "#f1f0ef",
+                        "tertiary-fixed": "#d1e4fb",
+                        "primary-fixed": "#ffdad7",
+                        "on-secondary-fixed": "#241a00",
+                        "secondary-fixed": "#ffe088",
+                        background: "#faf9f8",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed": "#410005",
+                        "inverse-surface": "#2f3130",
+                        "on-surface-variant": "#59413f",
+                        "surface-container-lowest": "#ffffff",
+                        error: "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#99abc1",
+                        "primary-fixed-dim": "#ffb3ae",
+                        "outline-variant": "#e1bfbc",
+                        outline: "#8d706e",
+                        surface: "#faf9f8",
+                        "on-primary-fixed-variant": "#8f0e1a",
+                        "inverse-primary": "#ffb3ae",
+                        "on-surface": "#1a1c1c",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#dadad9",
+                        "secondary-container": "#fed65b",
+                        "surface-container-low": "#f4f3f2",
+                        "primary-container": "#820012",
+                        "on-tertiary-fixed": "#091d2e",
+                        "on-tertiary-fixed-variant": "#36485b",
+                        "surface-variant": "#e3e2e1",
+                        "surface-container-highest": "#e3e2e1",
+                        "surface-tint": "#b12a2e",
+                        tertiary: "#182a3b"
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        full: "9999px"
+                    },
+                    fontFamily: {
+                        headline: ["Noto Serif"],
+                        body: ["Plus Jakarta Sans"],
+                        label: ["Plus Jakarta Sans"],
+                        display: "Noto Serif"
+                    }
+                }
+            }
+        };
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Noto Serif', serif; }
+        .glass-nav {
+            background-color: rgba(250, 249, 248, 0.8);
+            backdrop-filter: blur(12px);
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar Component -->
+<header class="docked full-width top-0 sticky z-50 bg-[#faf9f8]/80 dark:bg-[#1a1c1c]/80 backdrop-blur-xl shadow-sm dark:shadow-none shadow-[#910817]/5">
+<nav class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#820012] dark:text-[#ffb4a9] text-2xl hover:text-[#fed65b] transition-colors duration-300 scale-95 active:opacity-80">menu</button>
+<span class="text-2xl font-serif text-[#820012] dark:text-[#ffb4a9] tracking-widest uppercase font-bold">THE MODERN CALLIGRAPHER</span>
+</div>
+<div class="hidden md:flex gap-8 items-center font-['Noto_Serif'] font-bold tracking-tight">
+<a class="text-[#820012] dark:text-[#ffb4a9] border-b-2 border-[#fed65b] hover:text-[#fed65b] transition-colors duration-300" href="#">Expeditions</a>
+<a class="text-[#1a1c1c] dark:text-[#e3e2e1] hover:text-[#fed65b] transition-colors duration-300" href="#">Heritage</a>
+<a class="text-[#1a1c1c] dark:text-[#e3e2e1] hover:text-[#fed65b] transition-colors duration-300" href="#">Gastronomy</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#820012] dark:text-[#ffb4a9] text-2xl hover:text-[#fed65b] transition-colors duration-300 scale-95 active:opacity-80">search</button>
+</div>
+</nav>
+</header>
+<main class="relative">
+<!-- Hero Section -->
+<section class="relative h-[795px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Misty mountains of Guilin" class="w-full h-full object-cover brightness-[0.7]" data-alt="Cinematic wide shot of misty limestone karsts in Guilin at dawn with soft golden light hitting the peaks and fog in valleys" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvuQh9nXtIo75rDzXH5VLofwNmof98chULQ2krOEMSg46pIvOh01ncf1F-Ze0Uk6xJCVUBENakVPcPnGaGhxinQVCzLS8WnQjVFbBdLani2utibThjWQGcDkXheZzUCpO6h7ZN73C38GwYbmyJ1ro3HGtUlUjrK8La0cMLVj5r45T1FYiyf9FRolNqvvDBlEVENjWxZ6CmFfaV06fOUnC-cdzOEsk22kWTZEMqLQDbcVSXutBCnD53nahyYgQetrs6SkHm3VXhoU--"/>
+<!-- Gradient Overlay for better readability -->
+<div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-black/80"></div>
+</div>
+<div class="relative z-10 text-center px-6 max-w-4xl">
+<span class="label-md text-secondary-fixed bg-primary/40 px-4 py-1 rounded-full backdrop-blur-md mb-6 inline-block tracking-widest uppercase text-sm font-semibold">Special Edition</span>
+<h1 class="text-6xl md:text-8xl text-surface-container-lowest leading-tight mb-8 drop-shadow-2xl">Expeditions Through China</h1>
+<p class="text-xl md:text-2xl text-white font-medium max-w-2xl mx-auto leading-relaxed drop-shadow-xl">
+                    A digital journey into the rhythm of the Middle Kingdom, where ancient ink meets modern steel.
+                </p>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
+<span class="text-white text-xs tracking-widest uppercase drop-shadow-md">Scroll to explore</span>
+<div class="w-[1px] h-12 bg-gradient-to-b from-white to-transparent"></div>
+</div>
+</section>
+<!-- Introduction Section -->
+<section class="py-24 px-6 md:px-12 max-w-screen-xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-7">
+<h2 class="text-4xl md:text-5xl text-primary mb-8">The Beauty of a Living Continent</h2>
+<p class="text-body-lg text-on-surface/80 leading-[1.8] text-lg mb-6">
+                        China is not merely a destination; it is an epic that has been unfolding for millennia. From the snow-capped majesty of the Himalayas to the neon-drenched skylines of the eastern seaboard, it offers a visual and cultural diversity that defies simple categorization.
+                    </p>
+<p class="text-body-lg text-on-surface/80 leading-[1.8] text-lg">
+                        To travel here is to walk through the pages of history while witnessing the rapid pulse of the future. It is a land where every brushstroke on a silk scroll finds its echo in the architectural silhouettes of its modern metropolises.
+                    </p>
+</div>
+<div class="md:col-span-5 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl rotate-3 transform transition-transform hover:rotate-0 duration-500">
+<img alt="Traditional Chinese architecture" class="w-full h-full object-cover" data-alt="Intricate close-up of a traditional red Chinese temple roof with golden dragon carvings against a deep blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC847WysvvOSOM0DvcsW5S1bTaB77PM9Yb8oDorlhLNqDisazNL8EEhfs-lxo8FchGELlTBNQSbVfrDhx4Fr2O8ZHj1YkCY4Y3OxG0J_XHbzwIUWiPd3IVQrvuuJRG7Qw4lnsBhABjNofjN2qKJTUPCHkavy98HQv0DpWZIELpXFRj_w05W0MfNAXczcicee1DQ1eCFK-ySnwkoBO-A5ReUA6NpIXLbHcMzltts-wqxCY1fxRG8dDMdMObwrFNE1OXOKeo6KeZJgeiE"/>
+</div>
+<div class="absolute -bottom-6 -left-6 w-32 h-32 bg-secondary-container rounded-full -z-10 opacity-30 blur-2xl"></div>
+</div>
+</div>
+</section>
+<!-- Iconic Destinations: Bento Grid -->
+<section class="bg-surface-container-low py-24 px-6 md:px-12">
+<div class="max-w-screen-2xl mx-auto">
+<div class="mb-16">
+<span class="text-secondary font-bold tracking-widest uppercase text-sm">Discover</span>
+<h2 class="text-5xl text-on-surface mt-2">Iconic Destinations</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[1200px]">
+<!-- The Great Wall -->
+<div class="md:col-span-8 md:row-span-2 group relative overflow-hidden rounded-xl bg-surface-container-lowest">
+<img alt="Great Wall of China" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Wide panoramic view of the Great Wall of China winding over steep green mountain ridges under a dramatic sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFZ8pCxbgDY2p3DHlscKobam-rqpLe9f_sbt5AY1NbjP17D4PaXJSUd_91hQPQyOXUmIvoYXCsxqgZNgKZ6uWLADxIpgQUP2fRv1EKnjI7aZ26NzI0QbzAIM1_7UTEVSZf-4TdDFIHC77DyWd_25rhUoVg0CfXqo9Hwvnrn_7eAfj7aR_aWwq-pLtykwarxAke7tAiyVBuBALe5tMftOA8pHepQZn4tKuZcLiHH_Ey1HW1V83hLEClxfAh3fZEukcUYvzc66ob_OA4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 p-8 text-white">
+<span class="bg-primary px-3 py-1 text-xs font-bold uppercase rounded mb-4 inline-block">UNESCO Heritage</span>
+<h3 class="text-4xl mb-2 font-serif">The Great Wall</h3>
+<p class="max-w-md opacity-90">An architectural feat without equal, the Great Wall is the longest wall in the world, stretching over 21,000 kilometers across the northern frontiers.</p>
+</div>
+</div>
+<!-- The Terracotta Army -->
+<div class="md:col-span-4 md:row-span-1 group relative overflow-hidden rounded-xl bg-surface-container-lowest">
+<img alt="Terracotta Army" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Detailed close-up of terracotta soldiers with unique facial expressions and armor details in the Xi'an excavation pits" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAympMZdI8scoZBealdvoDKJ8PUsI8_t2vSmd2xpfABjGTDBB2ea5nfmt5vkdKxV99TWYj0UAYBvyiU9qze1v_akAUQzNVsrghx4Vh6YVXMIQBzksgfN5a6zFqiS50s5IC82nE9aFNchKrul2WrDLNhI4c-trIchY-YjoQRrCBAGyVDFtkHil49CXQbrwHuXoLWrArYPIFkvDrz8aujxrzRwCQIMX4jbl-tLzhHGcLn1_HH1Ozru_xSsG-y9H8LbAUGSlVNQYmJgGqS"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 p-6 text-white">
+<h3 class="text-2xl mb-1 font-serif">Terracotta Army</h3>
+<p class="text-sm opacity-90">Discovered in 1974, this silent guard of 8,000 soldiers protects the first Emperor of China.</p>
+</div>
+</div>
+<!-- The Bund -->
+<div class="md:col-span-4 md:row-span-1 group relative overflow-hidden rounded-xl bg-surface-container-lowest">
+<img alt="The Bund Shanghai" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Night view of the Shanghai Bund showing the contrast between colonial buildings and the neon futuristic Pudong skyline" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeNU9E6-BAL_V-o4sY9v8F5xR6UsGkhlzQ1sOdX4fTvoXPGS3VQccdoAgE-jmwb2XCVEdYY-J6AmAkVa741G-BnevmVntawCCuDQuFcclY67gskZwEvR30mNTJGOjNGM9tZFSPWWXlrbc28UG8AHjaWR-02f5Nc77lVCuklQ4oTDG-95VYGmGvkB6rmp8vUiFaACtc_Z9Mkr733XHcWX--eE2S38G50UVxvVDOZUEnklYtv8Z07ipCSu6AOBNLhNbECHtJ00-iqZLe"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 p-6 text-white">
+<h3 class="text-2xl mb-1 font-serif">The Bund</h3>
+<p class="text-sm opacity-90">Where colonial elegance meets the futuristic pulse of the Shanghai skyline.</p>
+</div>
+</div>
+<!-- Forbidden City -->
+<div class="md:col-span-5 md:row-span-2 group relative overflow-hidden rounded-xl bg-surface-container-lowest">
+<img alt="Forbidden City" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Vast courtyard of the Forbidden City in Beijing with traditional red and gold palatial structures under a clear sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5Y51eKaaRc6W9NdDajaX1mN_oqjdp2aKIje_zMRkou9GEgEaSiVd6tqCwNxNpqljBG6vRgSDO4L93V4Evl-sr9Eu8oByIQYOnNFf5773lzRh-eNgAIviIvcuVDR0vWKIb_AjvY8c4yQFcpOP0AUvkD1cAerpSrQr-mlIboP0WrwWlEfE0Rs_kWBUCjLwT9DfOrHXi29qyovciexbiM1-iJMMSFLLgXXKbEFOHEDkRuBhOYTsXSYYODdapr6BYd-xR0f5HeZ9e3dEg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 p-8 text-white">
+<h3 class="text-3xl mb-2 font-serif">The Forbidden City</h3>
+<p class="opacity-90">A magnificent 'palace city' in the heart of Beijing, boasting over 8,000 rooms of imperial splendor.</p>
+</div>
+</div>
+<!-- Victoria Harbor -->
+<div class="md:col-span-7 md:row-span-2 group relative overflow-hidden rounded-xl bg-surface-container-lowest">
+<img alt="Victoria Harbor Hong Kong" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="High angle view from Victoria Peak looking down at the dense skyscrapers and Victoria Harbor of Hong Kong during twilight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPfSm1iWagyza6FLY9KMwI4mbCkQVt6S57ZfZ7MLg4ahMeIO0KHOtEnRVt7_DKfOu25r_hj-gM063Lhk0Fjv0VT2LzX1KL0qBX0iZhnvhJW_fgnVNV367_YR3Lu4IfotBO7s9x74yJCjrWd-IQ4oks_F4u9Bh_8RnaiyEf7rKPP6lvCJKHQXXHLlQr83rayAYSvm-48-dagmkot8GIj3en2xiB4vX-9slCkJm7rkTLvHP8PaZZr0XP-3hLwJZI5mzUcfSU4obBORA8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 p-8 text-white">
+<h3 class="text-3xl mb-2 font-serif">Victoria Harbor</h3>
+<p class="opacity-90">Experience the world's most iconic skyline view from the majestic heights of Victoria Peak.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- If I Traveled Section: Asymmetric Grammar Focus -->
+<section class="py-32 px-6 md:px-12 max-w-4xl mx-auto border-l-4 border-secondary-container pl-12 ml-6 md:ml-auto">
+<h2 class="text-4xl text-primary mb-12">If I Traveled to China...</h2>
+<div class="space-y-12">
+<div class="flex gap-6 group">
+<span class="text-4xl font-serif text-secondary-fixed-dim/80 group-hover:text-primary transition-colors duration-300">01</span>
+<p class="text-xl font-medium leading-relaxed italic">"If I visited the Great Wall, I would take hundreds of photos of the winding stone paths."</p>
+</div>
+<div class="flex gap-6 group">
+<span class="text-4xl font-serif text-secondary-fixed-dim/80 group-hover:text-primary transition-colors duration-300">02</span>
+<p class="text-xl font-medium leading-relaxed italic">"If I had more time, I would explore the rural villages in the southern provinces."</p>
+</div>
+<div class="flex gap-6 group">
+<span class="text-4xl font-serif text-secondary-fixed-dim/80 group-hover:text-primary transition-colors duration-300">03</span>
+<p class="text-xl font-medium leading-relaxed italic">"If I saw the Terracotta Army, I would be amazed by the intricate detail of each soldier."</p>
+</div>
+<div class="flex gap-6 group">
+<span class="text-4xl font-serif text-secondary-fixed-dim/80 group-hover:text-primary transition-colors duration-300">04</span>
+<p class="text-xl font-medium leading-relaxed italic">"If I walked through the Forbidden City, I would feel like royalty in an ancient era."</p>
+</div>
+<div class="flex gap-6 group">
+<span class="text-4xl font-serif text-secondary-fixed-dim/80 group-hover:text-primary transition-colors duration-300">05</span>
+<p class="text-xl font-medium leading-relaxed italic">"If I stayed in Shanghai, I would spend every evening watching the lights on the Bund."</p>
+</div>
+<div class="flex gap-6 group">
+<span class="text-4xl font-serif text-secondary-fixed-dim/80 group-hover:text-primary transition-colors duration-300">06</span>
+<p class="text-xl font-medium leading-relaxed italic">"If I reached Victoria Peak, I would wait for the sun to set over the harbor."</p>
+</div>
+<div class="flex gap-6 group">
+<span class="text-4xl font-serif text-secondary-fixed-dim/80 group-hover:text-primary transition-colors duration-300">07</span>
+<p class="text-xl font-medium leading-relaxed italic">"If I learned basic Mandarin, I would talk to the local artisans in the markets."</p>
+</div>
+<div class="flex gap-6 group">
+<span class="text-4xl font-serif text-secondary-fixed-dim/80 group-hover:text-primary transition-colors duration-300">08</span>
+<p class="text-xl font-medium leading-relaxed italic">"If I tried Sichuan food, I would prepare myself for the intense spicy flavors."</p>
+</div>
+<div class="flex gap-6 group">
+<span class="text-4xl font-serif text-secondary-fixed-dim/80 group-hover:text-primary transition-colors duration-300">09</span>
+<p class="text-xl font-medium leading-relaxed italic">"If I booked a river cruise, I would drift slowly through the karst mountains of Yangshuo."</p>
+</div>
+<div class="flex gap-6 group">
+<span class="text-4xl font-serif text-secondary-fixed-dim/80 group-hover:text-primary transition-colors duration-300">10</span>
+<p class="text-xl font-medium leading-relaxed italic">"If I bought a calligraphy set, I would practice the ancient strokes every morning."</p>
+</div>
+</div>
+</section>
+<!-- Q&A Comments Section -->
+<section class="bg-surface-container-high py-24 px-6 md:px-12">
+<div class="max-w-4xl mx-auto">
+<div class="mb-12 flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-4xl">forum</span>
+<h2 class="text-3xl font-serif">Cultural Dialogue</h2>
+</div>
+<div class="space-y-8">
+<!-- Comment 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm border-l-8 border-primary">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed font-bold">JD</div>
+<div>
+<h4 class="font-bold">Julian Drake</h4>
+<p class="text-xs text-outline italic">Travel Enthusiast</p>
+</div>
+</div>
+<p class="text-on-surface/90 mb-6 font-medium">Q: From the 5 places mentioned, which one would you like to visit most? Why?</p>
+<div class="bg-surface-container-low p-6 rounded-xl relative">
+<span class="material-symbols-outlined absolute -top-3 left-6 bg-primary text-white p-1 rounded-full text-xs">reply</span>
+<p class="text-primary font-bold">A: If I had to choose, I would visit the Great Wall because of its incredible history and scale.</p>
+</div>
+</div>
+<!-- Comment 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm border-l-8 border-secondary">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed font-bold">ML</div>
+<div>
+<h4 class="font-bold">Mei Lin</h4>
+<p class="text-xs text-outline italic">Gastronomy Expert</p>
+</div>
+</div>
+<p class="text-on-surface/90 mb-6 font-medium">Q: What would you like to do as a tourist if you had the possibility to visit China?</p>
+<div class="bg-surface-container-low p-6 rounded-xl relative">
+<span class="material-symbols-outlined absolute -top-3 left-6 bg-secondary text-white p-1 rounded-full text-xs">reply</span>
+<p class="text-secondary font-bold">A: If I visited China, I would eat local street food in every city.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- NavigationDrawer (Mobile Menu Visualized) -->
+<div class="hidden fixed inset-y-0 left-0 z-[60] flex flex-col p-6 h-full w-80 rounded-r-3xl bg-[#faf9f8] dark:bg-[#1a1c1c] shadow-2xl shadow-[#910817]/10 transition-transform duration-300 transform -translate-x-full" id="drawer">
+<div class="flex items-center justify-between mb-12">
+<span class="font-serif text-[#820012] text-xl font-bold">Journal Sections</span>
+<button class="material-symbols-outlined text-outline">close</button>
+</div>
+<div class="flex flex-col gap-4 font-['Plus_Jakarta_Sans'] font-medium">
+<a class="flex items-center gap-4 p-4 bg-[#fed65b]/20 text-[#820012] font-bold rounded-xl ease-in-out duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">explore</span> Expeditions
+            </a>
+<a class="flex items-center gap-4 p-4 text-[#45576a] dark:text-[#c2c7cf] hover:bg-[#f4f3f2] dark:hover:bg-[#2a2c2c] rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined">history</span> Cultural Heritage
+            </a>
+<a class="flex items-center gap-4 p-4 text-[#45576a] dark:text-[#c2c7cf] hover:bg-[#f4f3f2] dark:hover:bg-[#2a2c2c] rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined">restaurant</span> Gastronomy
+            </a>
+<a class="flex items-center gap-4 p-4 text-[#45576a] dark:text-[#c2c7cf] hover:bg-[#f4f3f2] dark:hover:bg-[#2a2c2c] rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined">info</span> Practicalities
+            </a>
+<a class="flex items-center gap-4 p-4 text-[#45576a] dark:text-[#c2c7cf] hover:bg-[#f4f3f2] dark:hover:bg-[#2a2c2c] rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined">person</span> About
+            </a>
+</div>
+</div>
+<!-- Footer Component -->
+<footer class="bg-[#f4f3f2] dark:bg-[#111313] w-full py-12 px-8 flat no shadows border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-screen-2xl mx-auto text-center md:text-left font-['Plus_Jakarta_Sans'] text-sm leading-relaxed">
+<div class="max-w-md">
+<span class="font-serif text-[#820012] text-lg font-bold block mb-2">THE MODERN CALLIGRAPHER</span>
+<p class="text-[#45576a] dark:text-[#8e9192]">© 2024 The Modern Calligrapher. A Digital Expedition through the Middle Kingdom.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-[#45576a] dark:text-[#8e9192] hover:text-[#820012] dark:hover:text-[#ffb4a9] transition-opacity opacity-100 hover:opacity-80" href="#">Privacy Policy</a>
+<a class="text-[#45576a] dark:text-[#8e9192] hover:text-[#820012] dark:hover:text-[#ffb4a9] transition-opacity opacity-100 hover:opacity-80" href="#">Terms of Service</a>
+<a class="text-[#45576a] dark:text-[#8e9192] hover:text-[#820012] dark:hover:text-[#ffb4a9] transition-opacity opacity-100 hover:opacity-80" href="#">Contact Us</a>
+</div>
+</div>
+</footer>
+</body></html>
